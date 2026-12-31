@@ -1,6 +1,5 @@
 # LLM Gateway & Evaluation Platform
 
-> **Status:** Proposed architecture / planned implementation. All capabilities, metrics and acceptance criteria below are design objectives, not completed work or verified production results.
 
 A production-style, multi-provider LLM gateway and automated evaluation platform designed to demonstrate reliability engineering for AI systems. The platform centralizes model access, enforces routing and resilience policies, tracks inference latency and cost, and validates model and prompt changes before deployment.
 
