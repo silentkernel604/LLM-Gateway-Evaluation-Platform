@@ -3,7 +3,6 @@
 
 A production-style, multi-provider LLM gateway and automated evaluation platform designed to demonstrate reliability engineering for AI systems. The platform centralizes model access, enforces routing and resilience policies, tracks inference latency and cost, and validates model and prompt changes before deployment.
 
-This is the second component of an integrated AI Systems Reliability Engineering portfolio. It complements the [Production RAG Platform on Kubernetes](../production-rag-platform) by providing a stable inference interface and a repeatable AI quality-control process. The gateway is independently deployable and usable by other applications.
 
 ## Objectives
 
